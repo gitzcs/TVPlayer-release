@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "packageName": "com.tv.videos",
+  "minSdk": 19,
+  "changelog": "示例字段；正式发布时由 Python 脚本生成。",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "certificateSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "apk": [
+    "https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk"
+  ]
+}
