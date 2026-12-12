@@ -1,0 +1,16 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "packageName": "com.tv.videos",
+  "minSdk": 19,
+  "changelog": "首个应用内更新版本：加入自动版本检查（打开应用约 12 秒后检查一次，应用在前台期间每 6 小时再检查一次；播放视频时不提示，等播放结束或回到非播放页面再提示）、更新包完整性和签名校验，以及 Android 系统安装流程。设置页的“检查更新”可随时手动检查。\n- 更新检查与安装包下载加入 GitHub 加速线路：镜像不可用或过慢时自动换线，并回退 GitHub 官方地址；长按设置页“检查更新”可改为仅用官方线路。\n- 修复芒果TV、搜狐、乐视搜索：改读各平台搜索页实际请求的数据接口。\n- 搜狐搜索结果直接打开移动端专辑页并使用 https 地址；海报加载上限提高到 4 MiB。\n- 兼容 Android 4.4 的系统安装器：它不支持 content 地址时改为交给它可读的安装包文件。",
+  "sha256": "882af00536ab56c30f749e9e17d55f9cf4d423cb41eecbc9fc6381137100edc9",
+  "certificateSha256": "29bcc17743fcfe28a714b858e3eb00cc0ed658043548563c5fce4ca1ca049007",
+  "apk": [
+    "https://ghfast.top/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
+    "https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk"
+  ]
+}
