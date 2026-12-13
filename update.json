@@ -1,16 +1,16 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
+  "versionCode": 2,
+  "versionName": "0.1.1",
   "packageName": "com.tv.videos",
   "minSdk": 19,
-  "changelog": "首个应用内更新版本：加入自动版本检查（打开应用约 12 秒后检查一次，应用在前台期间每 6 小时再检查一次；播放视频时不提示，等播放结束或回到非播放页面再提示）、更新包完整性和签名校验，以及 Android 系统安装流程。设置页的“检查更新”可随时手动检查。\n- 更新检查与安装包下载加入 GitHub 加速线路：镜像不可用或过慢时自动换线，并回退 GitHub 官方地址；长按设置页“检查更新”可改为仅用官方线路。\n- 修复芒果TV、搜狐、乐视搜索：改读各平台搜索页实际请求的数据接口。\n- 搜狐搜索结果直接打开移动端专辑页并使用 https 地址；海报加载上限提高到 4 MiB。\n- 兼容 Android 4.4 的系统安装器：它不支持 content 地址时改为交给它可读的安装包文件。",
-  "sha256": "882af00536ab56c30f749e9e17d55f9cf4d423cb41eecbc9fc6381137100edc9",
+  "changelog": "0.1.1：内置转换线路、全平台搜索与电视剧分集修复。\n- VipVideo 配置全部随应用内置，与原线路去重合并为 57 条，无需手机或手动添加；设置页移除“导入 VipVideo 候选”入口。首次使用直接生效，精确旧默认配置自动升级，自定义和显式关闭配置保留。线路收录不代表全部可播放。\n- 输入片名、遥控确认、系统输入法确认和手机扫码提交默认搜索七个平台，各平台分别显示结果、无结果或失败；保留“当前源”单站搜索。\n- 修复芒果TV和搜狐电视剧总集数与分集列表；芒果仅收正片、排除预告和花絮，列表读取不完整时保留已读分集并支持重试。\n- 继续支持 Android 4.4（API 19）及更高版本，沿用原正式签名，可从 0.1.0 覆盖升级。",
+  "sha256": "86d19e2f346f71fd9ba7e6f480387a4f12850a2c55010b97c2df42ae2b0ad5c4",
   "certificateSha256": "29bcc17743fcfe28a714b858e3eb00cc0ed658043548563c5fce4ca1ca049007",
   "apk": [
-    "https://ghfast.top/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk",
-    "https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.0-release.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.1-release.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.1-release.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.1-release.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.1-release.apk",
+    "https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.1-release.apk"
   ]
 }
