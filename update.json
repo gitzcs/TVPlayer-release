@@ -1,16 +1,16 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
+  "versionCode": 4,
+  "versionName": "0.1.3",
   "packageName": "com.tv.videos",
   "minSdk": 19,
-  "changelog": "0.1.2：修复七平台与综艺播放解析、精简内置有效线路、优化更新下载与全平台分类。\n- 清理移除 50 余条失效及纯网页壳转换接口，仅保留实测可用的官方直连 JSON 线路（937、无名小站、无名小站直连），从 0.1.1 升级时自动迁移旧默认配置，自定义与关闭配置保持不变。\n- 接入官方两阶段直连协议与多线路自动回退，修复七平台视频、电影正片及《现在就出发 第4季》等综艺 64 位合成选集与中文季标解析，补齐详情页偶发空页/壳页容错。\n- 打通七个平台全部左侧分类视频列表与分页；修复设置页“检查更新”焦点位置与方向键路径。\n- 优化应用内更新下载：启用多条高速直连加速镜像、断点续传、智能切线与提前签名校验。\n- 继续支持 Android 4.4（API 19）及更高版本，沿用原正式签名，可从 0.1.0 / 0.1.1 直接覆盖升级。",
-  "sha256": "2bf5c8ea2c4082e350bdd836f3929cbe2d55167d3a4beb678be0c630287e84a0",
+  "changelog": "0.1.3：精简详情页与播放页界面，默认开启自动连播下一集。\n- 隐藏视频详情页与播放页「更多 / 播放设置」中的「用浏览器打开平台原网页」和「查看转换诊断」调试/辅助入口，详情页更清爽且首屏露出更多选集按钮，同时优化操作栏遥控器焦点链。\n- 将自动播放下一集（自动连播）默认设为开启，仍可在播放页随时手动关闭并记住偏好。\n- 保持内置 3 条实测可用官方直连转换线路与现有 M3U8 去广告策略不变，继续支持 Android 4.4（API 19）及更高版本，沿用原正式签名，可从 0.1.0 / 0.1.1 / 0.1.2 直接覆盖升级。",
+  "sha256": "dc1e803884211e6b851777e453d5f197ea8485b394647e8d60b0e2356e8cfeb1",
   "certificateSha256": "29bcc17743fcfe28a714b858e3eb00cc0ed658043548563c5fce4ca1ca049007",
   "apk": [
-    "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.2-release.apk",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.2-release.apk",
-    "https://gh.catmak.name/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.2-release.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.2-release.apk",
-    "https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.2-release.apk"
+    "https://edgeone.gh-proxy.org/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.3-release.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.3-release.apk",
+    "https://gh.catmak.name/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.3-release.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.3-release.apk",
+    "https://raw.githubusercontent.com/gitzcs/TVPlayer-release/main/apk/TVPlayer-0.1.3-release.apk"
   ]
 }
